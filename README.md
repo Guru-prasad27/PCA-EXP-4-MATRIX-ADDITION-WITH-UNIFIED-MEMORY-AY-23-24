@@ -41,7 +41,7 @@ Allocate Host Memory
 ## PROGRAM:
 
 # With memset()
-
+```
 %%writefile unifmem1.cu
 #include <stdio.h>
 #include <cuda_runtime.h>
@@ -286,9 +286,9 @@ int main(int argc, char **argv)
 
     return (0);
 }
-
+```
 # without memset()
-
+```
 %%writefile unifmem2.cu
 #include <stdio.h>
 #include <cuda_runtime.h>
@@ -531,7 +531,7 @@ int main(int argc, char **argv)
 
     return (0);
 }
-
+```
 ## OUTPUT:
 
 # With memset():
